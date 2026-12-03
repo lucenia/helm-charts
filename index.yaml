@@ -2,6 +2,19 @@ apiVersion: v1
 entries:
   lucenia:
   - apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-12-03T18:16:40.658650953Z"
+    description: A Helm chart for Lucenia
+    digest: 7a5553c0c8390d797e57683213eea8a93e431d5ac81459ae37922b93574e6ecb
+    home: https://lucenia.io
+    maintainers:
+    - name: Lucenia
+    name: lucenia
+    type: application
+    urls:
+    - https://github.com/lucenia/helm-charts/releases/download/lucenia-1.0.1/lucenia-1.0.1.tgz
+    version: 1.0.1
+  - apiVersion: v2
     appVersion: 1.0.0
     created: "2026-10-27T03:22:14.002615541Z"
     description: A Helm chart for Lucenia
@@ -339,4 +352,4 @@ entries:
     urls:
     - https://github.com/lucenia/helm-charts/releases/download/lucenia-0.1.4/lucenia-0.1.4.tgz
     version: 0.1.4
-generated: "2026-10-27T03:22:14.002832449Z"
+generated: "2026-12-03T18:16:40.658845786Z"
